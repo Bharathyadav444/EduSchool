@@ -1,0 +1,241 @@
+/* Basic page setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f2f5fa;
+    color: #26364b;
+    font-family: Arial, sans-serif;
+}
+
+/* Header and navigation */
+.top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 6%;
+    background-color: #23395d;
+    color: white;
+}
+
+.top-header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.top-header a {
+    color: white;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 6%;
+    background-color: white;
+}
+
+.navigation a {
+    padding: 10px 12px;
+    border-radius: 5px;
+    color: #26364b;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    background-color: #e9eef7;
+}
+
+/* Main dashboard content */
+.main-content {
+    width: min(100% - 32px, 1100px);
+    margin: 30px auto;
+}
+
+.welcome {
+    margin-bottom: 22px;
+}
+
+.welcome h2 {
+    margin-bottom: 8px;
+    color: #23395d;
+}
+
+.welcome p,
+.small-text {
+    color: #68778b;
+}
+
+.summary-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.card,
+.panel {
+    flex: 1;
+    min-width: 220px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 2px 8px #dce3ed;
+}
+
+.card h3 {
+    margin: 0;
+    color: #68778b;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.card-number {
+    margin: 12px 0 0;
+    color: #3478d4;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.content-panels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    margin-top: 0;
+    color: #23395d;
+    font-size: 19px;
+}
+
+.panel progress {
+    width: 100%;
+    height: 16px;
+    accent-color: #3478d4;
+}
+
+.panel li {
+    margin-bottom: 12px;
+}
+
+.students-panel {
+    margin-bottom: 24px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5eaf1;
+}
+
+th {
+    background-color: #f5f7fb;
+    color: #53647b;
+}
+
+.footer {
+    padding: 10px;
+    color: #68778b;
+    text-align: center;
+}
+
+/* Login page */
+.login-page {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 2px 12px #d5deea;
+}
+
+.login-card h1 {
+    margin: 0 0 24px;
+    color: #23395d;
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 8px;
+}
+
+.login-card p {
+    margin-top: 0;
+    color: #68778b;
+}
+
+.login-card label {
+    display: block;
+    margin: 16px 0 6px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd4e0;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.login-card button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #3478d4;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background-color: #285fa9;
+}
+
+/* Stack the panels on small screens */
+@media (max-width: 700px) {
+    .top-header {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .navigation {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .main-content {
+        margin-top: 22px;
+    }
+
+    .content-panels {
+        flex-direction: column;
+    }
+
+    .panel {
+        flex: auto;
+    }
+}

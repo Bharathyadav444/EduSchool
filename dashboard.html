@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-header">
+        <h1>🏫 EduSchool</h1>
+        <a href="login.html">Log out</a>
+    </header>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#students">Students</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#events">Events</a>
+    </nav>
+
+    <main class="main-content" id="dashboard">
+        <section class="welcome">
+            <h2>Welcome to your school dashboard</h2>
+            <p>Here is a quick look at what is happening at school.</p>
+        </section>
+
+        <section class="summary-cards" aria-label="School summary">
+            <article class="card">
+                <h3>Total students</h3>
+                <p class="card-number">845</p>
+            </article>
+            <article class="card">
+                <h3>Teachers</h3>
+                <p class="card-number">48</p>
+            </article>
+            <article class="card">
+                <h3>Classes</h3>
+                <p class="card-number">24</p>
+            </article>
+        </section>
+
+        <section class="content-panels">
+            <article class="panel" id="attendance">
+                <h2>Today's attendance</h2>
+                <p>Students present: <strong>92%</strong></p>
+                <progress value="92" max="100">92%</progress>
+                <p class="small-text">92 out of every 100 students are at school today.</p>
+            </article>
+
+            <article class="panel" id="events">
+                <h2>Upcoming events</h2>
+                <ul>
+                    <li>June 12 — Sports day</li>
+                    <li>June 18 — Science fair</li>
+                    <li>June 25 — Parent meeting</li>
+                </ul>
+            </article>
+        </section>
+
+        
+    <footer class="footer">
+        <p>EduSchool Dashboard</p>
+    </footer>
+</body>
+</html>
