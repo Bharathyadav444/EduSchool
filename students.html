@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <aside class="school-sidebar">
+        <a class="school-brand" href="dashboard.html#dashboard" aria-label="EduSchool dashboard">
+            <span class="school-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg>
+            </span>
+            <span class="school-brand-name">edu<span>school</span></span>
+        </a>
+        <p class="sidebar-label">MENU</p>
+        <nav class="school-navigation" aria-label="Main navigation">
+            <a class="school-nav-link" href="dashboard.html#dashboard">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+                <span>Dashboard</span>
+            </a>
+            <a class="school-nav-link active" href="students.html" aria-current="page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6M17 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg>
+                <span>Student</span>
+            </a>
+            <a class="school-nav-link" href="teachers.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20M16 5h5M18.5 2.5v5M17 15.2a4.7 4.7 0 0 1 4.5 4.8"/></svg>
+                <span>Teachers</span>
+            </a>
+            <a class="school-nav-link" href="principal.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12M2 20h20M9 20v-5h6v5"/><path d="M9 9h.01M15 9h.01M12 9h.01"/></svg>
+                <span>Principal</span>
+            </a>
+            <a class="school-nav-link" href="dashboard.html#attendance">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg>
+                <span>Attendance</span>
+            </a>
+            <a class="school-nav-link" href="leaves.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2 2 4-4"/></svg>
+                <span>Leaves</span>
+            </a>
+            <a class="school-nav-link" href="events.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+                <span>Events</span>
+            </a>
+        </nav>
+        <section class="leave-card" id="leave-balance" aria-labelledby="leave-title">
+            <span class="leave-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.6-8 11-8 11Z"/><path d="M8.5 12h7"/></svg></span>
+            <h2 id="leave-title">Leave balance</h2>
+            <p class="leave-balance"><strong>12</strong> days available</p>
+            <a class="leave-card-note" href="leaves.html">View leave details <span aria-hidden="true">→</span></a>
+        </section>
+        <a class="school-nav-link logout-link" href="login.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+            <span>Logout</span>
+        </a>
+    </aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-topbar">
+            <div class="page-heading">
+                <p class="breadcrumb">Pages <span>/</span> Students</p>
+                <h1>Students</h1>
+            </div>
+            <div class="topbar-profile">
+                <span class="topbar-school">Greenfield School</span>
+                <details class="profile-dropdown">
+                    <summary class="profile-trigger" aria-label="Open account menu">
+                        <span class="profile-avatar" aria-hidden="true">AM</span>
+                        <svg class="profile-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                    </summary>
+                    <div class="profile-menu">
+                        <div class="profile-menu-heading">
+                            <span class="profile-menu-avatar" aria-hidden="true">AM</span>
+                            <span><strong>Alex</strong><small>School administrator</small></span>
+                        </div>
+                        <a class="profile-signout" href="login.html">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+                            <span>Sign out</span>
+                        </a>
+                    </div>
+                </details>
+            </div>
+        </header>
+        <div class="dashboard-content">
+        <section class="welcome directory-header">
+            <div>
+                <h2>Student details</h2>
+                <p>845 students are enrolled. Sample student records:</p>
+            </div>
+            <details class="record-entry">
+                <summary class="record-entry-trigger"><span aria-hidden="true">+</span> Add student</summary>
+                <div class="record-entry-panel">
+                    <div class="record-entry-title">
+                        <h3>Add student manually</h3>
+                        <p>Enter the student's details below.</p>
+                    </div>
+                    <p class="record-entry-notice">HTML/CSS-only demo: student records are not saved.</p>
+                    <form class="record-form">
+                        <label>Full name
+                            <input type="text" name="student-name" autocomplete="name" placeholder="e.g. Maya Chen" required>
+                        </label>
+                        <label>Student ID
+                            <input type="text" name="student-id" placeholder="e.g. ES-1006" required>
+                        </label>
+                        <label>Class
+                            <select name="student-class" required>
+                                <option value="" selected disabled>Select a class</option>
+                                <option>Grade 1</option>
+                                <option>Grade 2</option>
+                                <option>Grade 3</option>
+                                <option>Grade 4</option>
+                                <option>Grade 5</option>
+                                <option>Grade 6</option>
+                                <option>Grade 7</option>
+                                <option>Grade 8</option>
+                                <option>Grade 9</option>
+                                <option>Grade 10</option>
+                                <option>Grade 11</option>
+                                <option>Grade 12</option>
+                            </select>
+                        </label>
+                        <label>Email
+                            <input type="email" name="student-email" autocomplete="email" placeholder="student@example.com" required>
+                        </label>
+                        <label>Parent or guardian phone <span class="optional-label">Optional</span>
+                            <input type="tel" name="guardian-phone" autocomplete="tel" placeholder="Phone number">
+                        </label>
+                    </form>
+                    <div class="record-entry-footer">
+                        <span>Saving records requires JavaScript or a backend.</span>
+                        <button class="record-save-button" type="button" disabled>Save student</button>
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <section class="panel" id="student-directory" aria-label="Student directory">
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Name</th>
+                            <th scope="col">Class</th>
+                            <th scope="col">Student ID</th>
+                            <th scope="col">Contact</th>
+                            <th scope="col">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Aarav Sharma</td>
+                            <td>Grade 6</td>
+                            <td>ES-1001</td>
+                            <td>aarav.sharma@example.test</td>
+                            <td><a class="student-edit-link" href="#edit-ES-1001" aria-label="Edit Aarav Sharma">Edit</a></td>
+                        </tr>
+                        <tr class="student-edit-row" id="edit-ES-1001" tabindex="-1">
+                            <td colspan="5">
+                                <div class="student-edit-card">
+                                    <div class="student-edit-heading">
+                                        <div><h3>Edit Aarav Sharma</h3><p>Update this student's details.</p></div>
+                                        <a class="student-edit-close" href="#student-directory">Close</a>
+                                    </div>
+                                    <p class="record-entry-notice">HTML/CSS-only demo: edits are not saved.</p>
+                                    <form class="record-form student-edit-form">
+                                        <label>Full name<input type="text" name="student-name" value="Aarav Sharma" required></label>
+                                        <label>Class
+                                            <select name="student-class" required>
+                                                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option selected>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+                                            </select>
+                                        </label>
+                                        <label>Student ID<input type="text" name="student-id" value="ES-1001" required></label>
+                                        <label>Email<input type="email" name="student-email" value="aarav.sharma@example.test" required></label>
+                                        <label>Parent or guardian phone <span class="optional-label">Optional</span><input type="tel" name="guardian-phone"></label>
+                                    </form>
+                                    <div class="record-entry-footer"><span>Saving changes requires JavaScript or a backend.</span><button class="record-save-button" type="button" disabled>Save changes</button></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ananya Patel</td>
+                            <td>Grade 7</td>
+                            <td>ES-1002</td>
+                            <td>ananya.patel@example.test</td>
+                            <td><a class="student-edit-link" href="#edit-ES-1002" aria-label="Edit Ananya Patel">Edit</a></td>
+                        </tr>
+                        <tr class="student-edit-row" id="edit-ES-1002" tabindex="-1">
+                            <td colspan="5">
+                                <div class="student-edit-card">
+                                    <div class="student-edit-heading">
+                                        <div><h3>Edit Ananya Patel</h3><p>Update this student's details.</p></div>
+                                        <a class="student-edit-close" href="#student-directory">Close</a>
+                                    </div>
+                                    <p class="record-entry-notice">HTML/CSS-only demo: edits are not saved.</p>
+                                    <form class="record-form student-edit-form">
+                                        <label>Full name<input type="text" name="student-name" value="Ananya Patel" required></label>
+                                        <label>Class
+                                            <select name="student-class" required>
+                                                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option selected>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+                                            </select>
+                                        </label>
+                                        <label>Student ID<input type="text" name="student-id" value="ES-1002" required></label>
+                                        <label>Email<input type="email" name="student-email" value="ananya.patel@example.test" required></label>
+                                        <label>Parent or guardian phone <span class="optional-label">Optional</span><input type="tel" name="guardian-phone"></label>
+                                    </form>
+                                    <div class="record-entry-footer"><span>Saving changes requires JavaScript or a backend.</span><button class="record-save-button" type="button" disabled>Save changes</button></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Rohan Kumar</td>
+                            <td>Grade 8</td>
+                            <td>ES-1003</td>
+                            <td>rohan.kumar@example.test</td>
+                            <td><a class="student-edit-link" href="#edit-ES-1003" aria-label="Edit Rohan Kumar">Edit</a></td>
+                        </tr>
+                        <tr class="student-edit-row" id="edit-ES-1003" tabindex="-1">
+                            <td colspan="5">
+                                <div class="student-edit-card">
+                                    <div class="student-edit-heading">
+                                        <div><h3>Edit Rohan Kumar</h3><p>Update this student's details.</p></div>
+                                        <a class="student-edit-close" href="#student-directory">Close</a>
+                                    </div>
+                                    <p class="record-entry-notice">HTML/CSS-only demo: edits are not saved.</p>
+                                    <form class="record-form student-edit-form">
+                                        <label>Full name<input type="text" name="student-name" value="Rohan Kumar" required></label>
+                                        <label>Class
+                                            <select name="student-class" required>
+                                                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option selected>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+                                            </select>
+                                        </label>
+                                        <label>Student ID<input type="text" name="student-id" value="ES-1003" required></label>
+                                        <label>Email<input type="email" name="student-email" value="rohan.kumar@example.test" required></label>
+                                        <label>Parent or guardian phone <span class="optional-label">Optional</span><input type="tel" name="guardian-phone"></label>
+                                    </form>
+                                    <div class="record-entry-footer"><span>Saving changes requires JavaScript or a backend.</span><button class="record-save-button" type="button" disabled>Save changes</button></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Meera Reddy</td>
+                            <td>Grade 6</td>
+                            <td>ES-1004</td>
+                            <td>meera.reddy@example.test</td>
+                            <td><a class="student-edit-link" href="#edit-ES-1004" aria-label="Edit Meera Reddy">Edit</a></td>
+                        </tr>
+                        <tr class="student-edit-row" id="edit-ES-1004" tabindex="-1">
+                            <td colspan="5">
+                                <div class="student-edit-card">
+                                    <div class="student-edit-heading">
+                                        <div><h3>Edit Meera Reddy</h3><p>Update this student's details.</p></div>
+                                        <a class="student-edit-close" href="#student-directory">Close</a>
+                                    </div>
+                                    <p class="record-entry-notice">HTML/CSS-only demo: edits are not saved.</p>
+                                    <form class="record-form student-edit-form">
+                                        <label>Full name<input type="text" name="student-name" value="Meera Reddy" required></label>
+                                        <label>Class
+                                            <select name="student-class" required>
+                                                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option selected>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+                                            </select>
+                                        </label>
+                                        <label>Student ID<input type="text" name="student-id" value="ES-1004" required></label>
+                                        <label>Email<input type="email" name="student-email" value="meera.reddy@example.test" required></label>
+                                        <label>Parent or guardian phone <span class="optional-label">Optional</span><input type="tel" name="guardian-phone"></label>
+                                    </form>
+                                    <div class="record-entry-footer"><span>Saving changes requires JavaScript or a backend.</span><button class="record-save-button" type="button" disabled>Save changes</button></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Arjun Nair</td>
+                            <td>Grade 9</td>
+                            <td>ES-1005</td>
+                            <td>arjun.nair@example.test</td>
+                            <td><a class="student-edit-link" href="#edit-ES-1005" aria-label="Edit Arjun Nair">Edit</a></td>
+                        </tr>
+                        <tr class="student-edit-row" id="edit-ES-1005" tabindex="-1">
+                            <td colspan="5">
+                                <div class="student-edit-card">
+                                    <div class="student-edit-heading">
+                                        <div><h3>Edit Arjun Nair</h3><p>Update this student's details.</p></div>
+                                        <a class="student-edit-close" href="#student-directory">Close</a>
+                                    </div>
+                                    <p class="record-entry-notice">HTML/CSS-only demo: edits are not saved.</p>
+                                    <form class="record-form student-edit-form">
+                                        <label>Full name<input type="text" name="student-name" value="Arjun Nair" required></label>
+                                        <label>Class
+                                            <select name="student-class" required>
+                                                <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option selected>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option>
+                                            </select>
+                                        </label>
+                                        <label>Student ID<input type="text" name="student-id" value="ES-1005" required></label>
+                                        <label>Email<input type="email" name="student-email" value="arjun.nair@example.test" required></label>
+                                        <label>Parent or guardian phone <span class="optional-label">Optional</span><input type="tel" name="guardian-phone"></label>
+                                    </form>
+                                    <div class="record-entry-footer"><span>Saving changes requires JavaScript or a backend.</span><button class="record-save-button" type="button" disabled>Save changes</button></div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>EduSchool Student Directory</p>
+        </footer>
+        </div>
+    </main>
+</body>
+</html>

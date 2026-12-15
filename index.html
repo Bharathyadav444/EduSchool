@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffaf4">
+    <meta name="description" content="Freshly made favorites, delivered to your door. Explore the Urban Feast menu and order online.">
+    <title>Urban Feast | Fresh food, good mood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="food-ordering.css">
+    <script src="food-ordering.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Urban Feast home">
+                <span class="brand-mark" aria-hidden="true">uf</span>
+                <span>urban<span class="brand-accent">feast</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#menu">Menu</a>
+                <a class="nav-link" href="#offers">Offers</a>
+                <a class="nav-link" href="#cart">Cart</a>
+                <a class="nav-link" href="#contact">Contact</a>
+                <a class="nav-link" href="#favorites">Favorites</a>
+                <a class="nav-link" href="#tracking">Track order</a>
+            </nav>
+            <div class="header-actions">
+                <button class="login-button" id="login-open" type="button">Sign in</button>
+                <a class="header-cart" href="#cart" aria-label="View cart, 0 items">
+                    <span aria-hidden="true">🛍</span><span class="cart-count" aria-live="polite">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero page-width" id="home">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="eyebrow-dot"></span> GOOD FOOD, GOOD MOOD</span>
+                <h1>Your cravings,<br>our <span>kinda thing.</span></h1>
+                <p>Big flavors, fresh ingredients, and the kind of comfort food that makes your day a little better.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#menu">Order Now <span aria-hidden="true">→</span></a>
+                    <div class="delivery-note"><span class="delivery-icon" aria-hidden="true">⌁</span><span><strong>Fast delivery</strong><small>At your doorstep in 30 min</small></span></div>
+                </div>
+                <div class="hero-rating"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><span><strong>4.9/5</strong> from 2,000+ happy bites</span></div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Freshly baked pepperoni pizza topped with basil">
+                <div class="hero-sticker"><span>MADE WITH</span><strong>♡</strong><span>REAL LOVE</span></div>
+                <div class="hero-caption"><span class="caption-icon" aria-hidden="true">✦</span><span><strong>Fan favorite</strong><small>Our signature loaded pizza</small></span><span class="caption-arrow" aria-hidden="true">↗</span></div>
+            </div>
+        </section>
+
+        <section class="section page-width categories-section" aria-labelledby="categories-title">
+            <div class="section-heading">
+                <div><span class="eyebrow">WHAT ARE YOU IN THE MOOD FOR?</span><h2 id="categories-title">Explore categories</h2></div>
+                <a class="text-link" href="#menu">View full menu <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="category-grid">
+                <button class="category-card" type="button" data-category-jump="Pizza"><span class="category-emoji" aria-hidden="true">🍕</span><strong>Pizza</strong><small>Wood-fired favorites</small></button>
+                <button class="category-card" type="button" data-category-jump="Burgers"><span class="category-emoji" aria-hidden="true">🍔</span><strong>Burgers</strong><small>Stacked &amp; smashed</small></button>
+                <button class="category-card" type="button" data-category-jump="Biryani"><span class="category-emoji" aria-hidden="true">🍛</span><strong>Biryani</strong><small>Slow-cooked comfort</small></button>
+                <button class="category-card" type="button" data-category-jump="Desserts"><span class="category-emoji" aria-hidden="true">🍰</span><strong>Desserts</strong><small>A little something sweet</small></button>
+                <button class="category-card" type="button" data-category-jump="Drinks"><span class="category-emoji" aria-hidden="true">🥤</span><strong>Drinks</strong><small>Cool sips &amp; more</small></button>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+            <div class="page-width">
+                <div class="section-heading menu-heading">
+                    <div><span class="eyebrow">MADE FRESH, JUST FOR YOU</span><h2 id="menu-title">Today’s delicious picks</h2></div>
+                    <label class="search-box">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+                        <input id="menu-search" type="search" placeholder="Search the menu" aria-label="Search menu">
+                    </label>
+                </div>
+                <div class="menu-controls">
+                    <div class="category-filters" role="group" aria-label="Filter menu by category">
+                        <button class="filter-chip selected" type="button" data-filter="All">All items</button>
+                        <button class="filter-chip" type="button" data-filter="Pizza">Pizza</button>
+                        <button class="filter-chip" type="button" data-filter="Burgers">Burgers</button>
+                        <button class="filter-chip" type="button" data-filter="Biryani">Biryani</button>
+                        <button class="filter-chip" type="button" data-filter="Desserts">Desserts</button>
+                        <button class="filter-chip" type="button" data-filter="Drinks">Drinks</button>
+                    </div>
+                    <div class="diet-filters" role="group" aria-label="Filter by dietary preference">
+                        <button class="diet-chip selected" type="button" data-diet="All">All</button>
+                        <button class="diet-chip" type="button" data-diet="Veg">Veg</button>
+                        <button class="diet-chip" type="button" data-diet="Non-veg">Non-veg</button>
+                    </div>
+                </div>
+                <div class="food-grid" id="menu-grid" aria-live="polite"></div>
+                <p class="empty-menu" id="empty-menu" hidden>No dishes match your search. Try another name or category.</p>
+            </div>
+        </section>
+
+        <section class="section favorites-section page-width" id="favorites" aria-labelledby="favorites-title">
+            <div class="section-heading">
+                <div><span class="eyebrow">SAVED FOR YOUR NEXT CRAVING</span><h2 id="favorites-title">Your favorites <span class="heading-heart">♡</span></h2></div>
+            </div>
+            <div class="food-grid favorite-grid" id="favorite-grid"></div>
+            <p class="favorites-empty" id="favorites-empty">Tap the heart on any dish to save it here.</p>
+        </section>
+
+        <section class="offer-banner page-width" id="offers" aria-labelledby="offer-title">
+            <div class="offer-copy"><span class="eyebrow">A LITTLE SOMETHING FOR YOU</span><h2 id="offer-title">Good food tastes<br>better with <span>30% off.</span></h2><p>Your first order just got a whole lot tastier.</p><a class="button button-light" href="#cart">Use code <strong>FIRSTBITE</strong> at checkout <span aria-hidden="true">→</span></a><small>30% off food subtotal · one-time offer</small></div>
+            <div class="offer-image"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Fresh pizza ready to share" loading="lazy"><span class="offer-badge">30%<small>OFF</small></span></div>
+        </section>
+
+        <section class="section cart-review-section page-width">
+            <article class="cart-card" id="cart" aria-labelledby="cart-title">
+                <div class="section-heading compact-heading"><div><span class="eyebrow">READY WHEN YOU ARE</span><h2 id="cart-title">Your cart</h2></div><span class="cart-pill" id="cart-item-count">0 items</span></div>
+                <div class="cart-items" id="cart-items" aria-live="polite"></div>
+                <div class="cart-empty" id="cart-empty"><span aria-hidden="true">🛍</span><strong>Your cart is waiting for something delicious.</strong><a href="#menu" class="text-link">Explore the menu →</a></div>
+                <div class="cart-totals" id="cart-totals" hidden>
+                    <div class="cart-total-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+                    <div class="cart-total-row discount-row" id="cart-discount-row" hidden><span>FIRSTBITE discount</span><strong id="cart-discount">−$0.00</strong></div>
+                    <div class="cart-total-row"><span>Delivery</span><strong id="cart-delivery">$0.00</strong></div>
+                    <div class="cart-total-row"><span>Estimated tax</span><strong id="cart-tax">$0.00</strong></div>
+                    <div class="cart-total-row grand-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+                </div>
+                <p class="cart-delivery" id="free-delivery-note">Free delivery on orders over $35 <span aria-hidden="true">🚲</span></p>
+                <button class="button button-primary checkout-button" id="checkout-open" type="button" disabled>Continue to checkout <span aria-hidden="true">→</span></button>
+            </article>
+            <article class="review-card" aria-labelledby="review-title">
+                <span class="eyebrow">KIND WORDS, FULL HEARTS</span>
+                <h2 id="review-title">People are saying<br><span>yummy things.</span></h2>
+                <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <blockquote>“The biryani is unreal, the delivery was so quick, and the little handwritten note totally made my day. Already planning my next order!”</blockquote>
+                <div class="review-author"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=80" alt="" loading="lazy"><span><strong>Priya M.</strong><small>Food lover &amp; regular</small></span><span class="review-quote-mark" aria-hidden="true">“</span></div>
+            </article>
+        </section>
+
+        <section class="tracking-section page-width" id="tracking" aria-labelledby="tracking-title">
+            <div class="tracking-copy">
+                <span class="eyebrow">FROM OUR KITCHEN TO YOUR DOOR</span>
+                <h2 id="tracking-title">Track your order</h2>
+                <p>Have an order number? Enter it here to check its demo status.</p>
+            </div>
+            <form class="tracking-form" id="tracking-form">
+                <label class="visually-hidden" for="tracking-code">Order number</label>
+                <input id="tracking-code" name="tracking-code" type="text" placeholder="e.g. UF-123456" required>
+                <button class="button button-primary" type="submit">Track order</button>
+            </form>
+            <div class="tracking-result" id="tracking-result" aria-live="polite" hidden></div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-inner page-width">
+            <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">uf</span><span>urban<span class="brand-accent">feast</span></span></a><p>Real food. Real good.<br>Made with love, delivered with a smile.</p></div>
+            <div class="footer-column"><h2>Explore</h2><a href="#home">Home</a><a href="#menu">Our menu</a><a href="#offers">Special offers</a><a href="#cart">Your cart</a></div>
+            <div class="footer-column"><h2>Say hello</h2><a href="tel:+18005550142">+1 (800) 555-0142</a><a href="mailto:hello@urbanfeast.example">hello@urbanfeast.example</a><span>24 Market Street, Foodtown</span></div>
+            <div class="footer-column social-column"><h2>Follow the flavor</h2><div class="social-links"><a href="https://instagram.com" aria-label="Instagram">ig</a><a href="https://facebook.com" aria-label="Facebook">f</a><a href="https://tiktok.com" aria-label="TikTok">tk</a></div><span>Fresh bites on your feed.</span></div>
+        </div>
+        <div class="footer-bottom page-width"><span>© 2026 Urban Feast. Made with ♡ and a little extra sauce.</span><span>Demo checkout · No real payment is processed</span></div>
+    </footer>
+
+    <dialog class="app-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+        <form class="dialog-form" id="checkout-form">
+            <div class="dialog-heading">
+                <div><span class="eyebrow">ALMOST THERE</span><h2 id="checkout-title">Delivery details</h2></div>
+                <button class="dialog-close" type="button" data-close-dialog aria-label="Close checkout">×</button>
+            </div>
+            <p class="dialog-note">This demo stores your order in this browser only. No payment is processed.</p>
+            <div class="checkout-fields">
+                <label>Full name<input name="customer-name" autocomplete="name" required placeholder="Your name"></label>
+                <label>Email<input name="customer-email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+                <label>Phone<input name="customer-phone" type="tel" autocomplete="tel" required placeholder="Phone number"></label>
+                <label class="full-field">Delivery address<input name="address" autocomplete="street-address" required placeholder="Street address, apartment, city"></label>
+                <label class="full-field">Delivery instructions <span class="optional-label">Optional</span><textarea name="instructions" rows="2" placeholder="Gate code, drop-off notes, etc."></textarea></label>
+            </div>
+            <fieldset class="payment-options">
+                <legend>Payment method <span class="optional-label">demo only</span></legend>
+                <label><input type="radio" name="payment" value="Card (demo)" checked> Card</label>
+                <label><input type="radio" name="payment" value="Cash on delivery"> Cash on delivery</label>
+                <label><input type="radio" name="payment" value="Digital wallet (demo)"> Digital wallet</label>
+            </fieldset>
+            <label class="promo-field">Promo code
+                <span class="promo-input-wrap"><input name="promo" id="promo-code" autocomplete="off" placeholder="FIRSTBITE"><button id="apply-promo" type="button">Apply</button></span>
+            </label>
+            <p class="promo-message" id="promo-message" aria-live="polite"></p>
+            <div class="checkout-summary"><span>Order total</span><strong id="checkout-total">$0.00</strong></div>
+            <button class="button button-primary submit-order" type="submit">Place demo order <span aria-hidden="true">→</span></button>
+        </form>
+    </dialog>
+
+    <dialog class="app-dialog compact-dialog" id="login-dialog" aria-labelledby="login-title">
+        <form class="dialog-form" id="login-form">
+            <div class="dialog-heading">
+                <div><span class="eyebrow">WELCOME TO THE TABLE</span><h2 id="login-title">Sign in</h2></div>
+                <button class="dialog-close" type="button" data-close-dialog aria-label="Close sign in">×</button>
+            </div>
+            <p class="dialog-note">Demo sign-in is saved only in this browser. No password is needed.</p>
+            <label>Your name<input name="login-name" autocomplete="name" required placeholder="e.g. Jamie"></label>
+            <label>Email address<input name="login-email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+            <button class="button button-primary submit-order" type="submit">Continue</button>
+        </form>
+    </dialog>
+
+    <dialog class="app-dialog compact-dialog" id="confirmation-dialog" aria-labelledby="confirmation-title">
+        <div class="dialog-form confirmation-content">
+            <span class="confirmation-icon" aria-hidden="true">✓</span>
+            <span class="eyebrow">ORDER RECEIVED</span>
+            <h2 id="confirmation-title">You're in for a treat!</h2>
+            <p id="confirmation-message">Your demo order has been saved in this browser.</p>
+            <p class="confirmation-code">Order number <strong id="confirmation-code">UF-000000</strong></p>
+            <div class="confirmation-actions">
+                <a class="button button-primary" id="confirmation-track" href="#tracking">Track this order</a>
+                <button class="text-button" type="button" data-close-dialog>Keep browsing</button>
+            </div>
+        </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

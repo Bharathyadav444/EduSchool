@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>Teacher Leaves | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <aside class="school-sidebar">
+        <a class="school-brand" href="dashboard.html#dashboard" aria-label="EduSchool dashboard">
+            <span class="school-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg>
+            </span>
+            <span class="school-brand-name">edu<span>school</span></span>
+        </a>
+        <p class="sidebar-label">MENU</p>
+        <nav class="school-navigation" aria-label="Main navigation">
+            <a class="school-nav-link" href="dashboard.html#dashboard">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+                <span>Dashboard</span>
+            </a>
+            <a class="school-nav-link" href="students.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6M17 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg>
+                <span>Student</span>
+            </a>
+            <a class="school-nav-link" href="teachers.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20M16 5h5M18.5 2.5v5M17 15.2a4.7 4.7 0 0 1 4.5 4.8"/></svg>
+                <span>Teachers</span>
+            </a>
+            <a class="school-nav-link" href="principal.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12M2 20h20M9 20v-5h6v5"/><path d="M9 9h.01M15 9h.01M12 9h.01"/></svg>
+                <span>Principal</span>
+            </a>
+            <a class="school-nav-link" href="dashboard.html#attendance">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg>
+                <span>Attendance</span>
+            </a>
+            <a class="school-nav-link active" href="leaves.html" aria-current="page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2 2 4-4"/></svg>
+                <span>Leaves</span>
+            </a>
+            <a class="school-nav-link" href="events.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+                <span>Events</span>
+            </a>
+        </nav>
+        <section class="leave-card" aria-labelledby="leave-card-title">
+            <span class="leave-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.6-8 11-8 11Z"/><path d="M8.5 12h7"/></svg></span>
+            <h2 id="leave-card-title">Leave balance</h2>
+            <p class="leave-balance"><strong>12</strong> days available</p>
+            <a class="leave-card-note" href="leaves.html">View leave details <span aria-hidden="true">→</span></a>
+        </section>
+        <a class="school-nav-link logout-link" href="login.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+            <span>Logout</span>
+        </a>
+    </aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-topbar">
+            <div class="page-heading">
+                <p class="breadcrumb">Pages <span>/</span> Leaves</p>
+                <h1>Teacher leaves</h1>
+            </div>
+            <div class="topbar-profile">
+                <span class="topbar-school">Greenfield School</span>
+                <details class="profile-dropdown">
+                    <summary class="profile-trigger" aria-label="Open account menu">
+                        <span class="profile-avatar" aria-hidden="true">AM</span>
+                        <svg class="profile-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                    </summary>
+                    <div class="profile-menu">
+                        <div class="profile-menu-heading">
+                            <span class="profile-menu-avatar" aria-hidden="true">AM</span>
+                            <span><strong>Alex</strong><small>School administrator</small></span>
+                        </div>
+                        <a class="profile-signout" href="login.html">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+                            <span>Sign out</span>
+                        </a>
+                    </div>
+                </details>
+            </div>
+        </header>
+
+        <div class="dashboard-content">
+            <section class="welcome directory-header">
+                <div>
+                    <h2>Teacher leave</h2>
+                    <p>Check your balance and review time-off requests.</p>
+                </div>
+                <details class="record-entry">
+                    <summary class="record-entry-trigger"><span aria-hidden="true">+</span> Request leave</summary>
+                    <div class="record-entry-panel">
+                        <div class="record-entry-title">
+                            <h3>Request time off</h3>
+                            <p>Complete the details for your leave request.</p>
+                        </div>
+                        <p class="record-entry-notice">HTML/CSS-only demo: leave requests are not saved.</p>
+                        <form class="record-form">
+                            <label>Leave type
+                                <select name="leave-type" required>
+                                    <option value="" selected disabled>Select leave type</option>
+                                    <option>Casual leave</option>
+                                    <option>Sick leave</option>
+                                    <option>Personal leave</option>
+                                    <option>Unpaid leave</option>
+                                </select>
+                            </label>
+                            <label>Start date
+                                <input type="date" name="start-date" required>
+                            </label>
+                            <label>End date
+                                <input type="date" name="end-date" required>
+                            </label>
+                            <label>Reason <span class="optional-label">Optional</span>
+                                <textarea name="leave-reason" rows="3" placeholder="Add a short note"></textarea>
+                            </label>
+                        </form>
+                        <div class="record-entry-footer">
+                            <span>Saving requests requires JavaScript or a backend.</span>
+                            <button class="record-save-button" type="button" disabled>Submit request</button>
+                        </div>
+                    </div>
+                </details>
+            </section>
+
+            <section class="leave-metrics" aria-label="Leave summary">
+                <article class="leave-metric-card">
+                    <span class="leave-metric-label">Available days</span>
+                    <strong>12</strong>
+                    <small>Remaining this year</small>
+                </article>
+                <article class="leave-metric-card pending-metric">
+                    <span class="leave-metric-label">Pending requests</span>
+                    <strong>1</strong>
+                    <small>Waiting for approval</small>
+                </article>
+                <article class="leave-metric-card approved-metric">
+                    <span class="leave-metric-label">Approved days</span>
+                    <strong>6</strong>
+                    <small>Used this year</small>
+                </article>
+            </section>
+
+            <section class="panel leave-history" aria-labelledby="leave-history-title">
+                <div class="leave-history-heading">
+                    <div>
+                        <h2 id="leave-history-title">Recent leave requests</h2>
+                        <p>Sample teacher leave history</p>
+                    </div>
+                    <span class="sample-label">DEMO DATA</span>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Dates</th>
+                                <th scope="col">Leave type</th>
+                                <th scope="col">Days</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Dec 21–22, 2026</td>
+                                <td>Casual leave</td>
+                                <td>2</td>
+                                <td><span class="leave-status status-pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>Sep 8–9, 2026</td>
+                                <td>Sick leave</td>
+                                <td>2</td>
+                                <td><span class="leave-status status-approved">Approved</span></td>
+                            </tr>
+                            <tr>
+                                <td>Jul 13–16, 2026</td>
+                                <td>Casual leave</td>
+                                <td>4</td>
+                                <td><span class="leave-status status-approved">Approved</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">© 2026 EduSchool <span>Growing brighter, together.</span></footer>
+        </div>
+    </main>
+</body>
+</html>

@@ -3,64 +3,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>School Dashboard</title>
+        <meta name="theme-color" content="#f6f7fb">
+    <meta name="description" content="A clear overview of your school, all in one place.">
+    <title>Dashboard | EduSchool</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="top-header">
-        <h1>🏫 EduSchool</h1>
-        <a href="login.html">Log out</a>
-    </header>
+<body class="dashboard-page">
+    <aside class="school-sidebar">
+        <a class="school-brand" href="dashboard.html#dashboard" aria-label="EduSchool dashboard">
+            <span class="school-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg>
+            </span>
+            <span class="school-brand-name">edu<span>school</span></span>
+        </a>
 
-    <nav class="navigation" aria-label="Main navigation">
-        <a href="#dashboard">Dashboard</a>
-        <a href="#students">Students</a>
-        <a href="#attendance">Attendance</a>
-        <a href="#events">Events</a>
-    </nav>
+        <p class="sidebar-label">MENU</p>
+        <nav class="school-navigation" aria-label="Main navigation">
+            <a class="school-nav-link active" href="dashboard.html#dashboard" aria-current="page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+                <span>Dashboard</span>
+            </a>
+            <a class="school-nav-link" href="students.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6M17 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg>
+                <span>Student</span>
+            </a>
+            <a class="school-nav-link" href="teachers.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20M16 5h5M18.5 2.5v5M17 15.2a4.7 4.7 0 0 1 4.5 4.8"/></svg>
+                <span>Teachers</span>
+            </a>
+            <a class="school-nav-link" href="principal.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12M2 20h20M9 20v-5h6v5"/><path d="M9 9h.01M15 9h.01M12 9h.01"/></svg>
+                <span>Principal</span>
+            </a>
+            <a class="school-nav-link" href="dashboard.html#attendance">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg>
+                <span>Attendance</span>
+            </a>
+            <a class="school-nav-link" href="leaves.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2 2 4-4"/></svg>
+                <span>Leaves</span>
+            </a>
+            <a class="school-nav-link" href="events.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg>
+                <span>Events</span>
+            </a>
+        </nav>
 
-    <main class="main-content" id="dashboard">
-        <section class="welcome">
-            <h2>Welcome to your school dashboard</h2>
-            <p>Here is a quick look at what is happening at school.</p>
+        <section class="leave-card" id="leave-balance" aria-labelledby="leave-title">
+            <span class="leave-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-8-4.4-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.6-8 11-8 11Z"/><path d="M8.5 12h7"/></svg>
+            </span>
+            <h2 id="leave-title">Leave balance</h2>
+            <p class="leave-balance"><strong>12</strong> days available</p>
+            <a class="leave-card-note" href="leaves.html">View leave details <span aria-hidden="true">→</span></a>
         </section>
 
-        <section class="summary-cards" aria-label="School summary">
-            <article class="card">
-                <h3>Total students</h3>
-                <p class="card-number">845</p>
-            </article>
-            <article class="card">
-                <h3>Teachers</h3>
-                <p class="card-number">48</p>
-            </article>
-            <article class="card">
-                <h3>Classes</h3>
-                <p class="card-number">24</p>
-            </article>
-        </section>
+        <a class="school-nav-link logout-link" href="login.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+            <span>Logout</span>
+        </a>
+    </aside>
 
-        <section class="content-panels">
-            <article class="panel" id="attendance">
-                <h2>Today's attendance</h2>
-                <p>Students present: <strong>92%</strong></p>
-                <progress value="92" max="100">92%</progress>
-                <p class="small-text">92 out of every 100 students are at school today.</p>
-            </article>
+    <main class="dashboard-main" id="dashboard">
+        <header class="dashboard-topbar">
+            <div class="page-heading">
+                <p class="breadcrumb">Pages <span>/</span> Dashboard</p>
+                <h1>Dashboard</h1>
+            </div>
+            <div class="topbar-profile">
+                <span class="topbar-school">Greenfield School</span>
+                <details class="profile-dropdown">
+                    <summary class="profile-trigger" aria-label="Open account menu">
+                        <span class="profile-avatar" aria-hidden="true">AM</span>
+                        <svg class="profile-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                    </summary>
+                    <div class="profile-menu">
+                        <div class="profile-menu-heading">
+                            <span class="profile-menu-avatar" aria-hidden="true">AM</span>
+                            <span><strong>Alex</strong><small>School administrator</small></span>
+                        </div>
+                        <a class="profile-signout" href="login.html">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg>
+                            <span>Sign out</span>
+                        </a>
+                    </div>
+                </details>
+            </div>
+        </header>
 
-            <article class="panel" id="events">
-                <h2>Upcoming events</h2>
-                <ul>
-                    <li>June 12 — Sports day</li>
-                    <li>June 18 — Science fair</li>
-                    <li>June 25 — Parent meeting</li>
-                </ul>
-            </article>
-        </section>
+        <div class="dashboard-content">
+            <section class="dashboard-welcome" aria-labelledby="welcome-title">
+                <div>
+                    <p class="section-kicker">MONDAY, DECEMBER 14, 2026</p>
+                    <h2 id="welcome-title">Good morning, Alex <span aria-hidden="true">✦</span></h2>
+                    <p>Here’s what’s happening at your school today.</p>
+                </div>
+                <a class="primary-button" href="students.html"><span aria-hidden="true">+</span> Add student</a>
+            </section>
 
-        
-    <footer class="footer">
-        <p>EduSchool Dashboard</p>
-    </footer>
+            <section class="dashboard-stats" aria-label="School statistics">
+                <article class="stat-card student-total-card">
+                    <div class="student-card-topline">
+                        <span class="stat-icon student-stat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6"/></svg></span>
+                        <a class="student-add-link" href="students.html"><span aria-hidden="true">+</span> Add student</a>
+                    </div>
+                    <span class="stat-label">Total students</span>
+                    <strong class="stat-number">845</strong>
+                    <span class="stat-note"><span class="trend-up">↗ 4.8%</span> vs last month</span>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-icon teacher-stat" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20M16 5h5M18.5 2.5v5"/></svg></span>
+                    <span class="stat-label">Total teachers</span>
+                    <strong class="stat-number">48</strong>
+                    <span class="stat-note">Across all departments</span>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-icon class-stat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20V7l9-4 9 4v13M2 20h20M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg></span>
+                    <span class="stat-label">Total classes</span>
+                    <strong class="stat-number">24</strong>
+                    <span class="stat-note">From Grade 1 to Grade 12</span>
+                </article>
+                <article class="stat-card">
+                    <span class="stat-icon attendance-stat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7 10 17l-5-5"/><circle cx="12" cy="12" r="9"/></svg></span>
+                    <span class="stat-label">Attendance today</span>
+                    <strong class="stat-number">92<span class="stat-percent">%</span></strong>
+                    <span class="stat-note"><span class="trend-up">On track</span> for today</span>
+                </article>
+            </section>
+
+            <section class="dashboard-grid" aria-label="School overview">
+                <article class="dashboard-card attendance-card" id="attendance">
+                    <div class="card-heading">
+                        <div><p class="card-eyebrow">OVERVIEW</p><h2>Attendance</h2></div>
+                        <a class="subtle-link" href="principal.html">View report <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="attendance-summary">
+                        <strong>92<span>%</span></strong>
+                        <span class="attendance-change"><span aria-hidden="true">↗</span> 2.4% <small>vs last week</small></span>
+                    </div>
+                    <p class="attendance-description">Students present this week</p>
+                    <div class="attendance-progress" role="img" aria-label="92 percent of students are present today">
+                        <span></span>
+                    </div>
+                    <div class="attendance-legend"><span><i></i> Present</span><span>92% of 845 students</span></div>
+                    <div class="week-chart" role="img" aria-label="Attendance this week: Monday 78 percent, Tuesday 86 percent, Wednesday 72 percent, Thursday 94 percent, Friday 82 percent">
+                        <div class="chart-day"><div class="chart-track"><span style="height:78%"></span></div><span>Mon</span></div>
+                        <div class="chart-day"><div class="chart-track"><span style="height:86%"></span></div><span>Tue</span></div>
+                        <div class="chart-day"><div class="chart-track"><span style="height:72%"></span></div><span>Wed</span></div>
+                        <div class="chart-day"><div class="chart-track"><span style="height:94%"></span></div><span>Thu</span></div>
+                        <div class="chart-day"><div class="chart-track"><span style="height:82%"></span></div><span>Fri</span></div>
+                    </div>
+                </article>
+
+                <article class="dashboard-card events-card">
+                    <div class="card-heading">
+                        <div><p class="card-eyebrow">SAVE THE DATE</p><h2>Upcoming events</h2></div>
+                        <a class="subtle-link" href="events.html">View all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="event-list">
+                        <li>
+                            <span class="event-date"><strong>25</strong><small>DEC</small></span>
+                            <span class="event-details"><strong>Christmas holiday</strong><small>School holiday</small></span>
+                            <span class="event-dot sports-dot" aria-label="Holiday"></span>
+                        </li>
+                        <li>
+                            <span class="event-date"><strong>26</strong><small>JAN</small></span>
+                            <span class="event-details"><strong>Republic Day</strong><small>School holiday</small></span>
+                            <span class="event-dot science-dot" aria-label="Holiday"></span>
+                        </li>
+                        <li>
+                            <span class="event-date"><strong>22</strong><small>MAR</small></span>
+                            <span class="event-details"><strong>Holi</strong><small>School holiday</small></span>
+                            <span class="event-dot parent-dot" aria-label="Holiday"></span>
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="dashboard-card principal-card">
+                    <div class="principal-avatar" aria-hidden="true">PR</div>
+                    <div class="principal-copy"><p class="card-eyebrow">SCHOOL LEADERSHIP</p><h2>Your principal</h2><p>Meet the person leading our school community.</p></div>
+                    <a class="principal-link" href="principal.html" aria-label="View principal details">→</a>
+                </article>
+            </section>
+
+            <footer class="dashboard-footer">© 2026 EduSchool <span>Growing brighter, together.</span></footer>
+        </div>
+    </main>
 </body>
 </html>

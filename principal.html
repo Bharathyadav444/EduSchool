@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principal Dashboard | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-header">
+        <h1>🏫 EduSchool</h1>
+        <a href="login.html">Log out</a>
+    </header>
+
+    <nav class="navigation" aria-label="Main navigation">
+        <a href="dashboard.html#dashboard">Dashboard</a>
+        <a href="students.html">Students</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="principal.html" aria-current="page">Principal</a>
+        <a href="dashboard.html#attendance">Attendance</a>
+        <a href="leaves.html">Leaves</a>
+        <a href="events.html">Events</a>
+    </nav>
+
+    <main class="main-content">
+        <section class="welcome">
+            <h2>Principal dashboard</h2>
+            <p>School-wide enrollment, staffing, attendance, and event overview.</p>
+        </section>
+
+        <section class="summary-cards" aria-label="School overview">
+            <article class="card">
+                <h3>Total students</h3>
+                <p class="card-number">845</p>
+            </article>
+            <article class="card">
+                <h3>Teachers</h3>
+                <p class="card-number">48</p>
+            </article>
+            <article class="card">
+                <h3>Classes</h3>
+                <p class="card-number">24</p>
+            </article>
+            <article class="card">
+                <h3>Today's attendance</h3>
+                <p class="card-number">92%</p>
+            </article>
+        </section>
+
+        <section class="content-panels" aria-label="School operations">
+            <article class="panel">
+                <h2>Attendance overview</h2>
+                <p>Students present today: <strong>92%</strong></p>
+                <progress value="92" max="100">92%</progress>
+                <p class="small-text">92 out of every 100 students are at school today.</p>
+            </article>
+
+            <article class="panel">
+                <h2>Upcoming events</h2>
+                <ul>
+                    <li>June 12 — Sports day</li>
+                    <li>June 18 — Science fair</li>
+                    <li>June 25 — Parent meeting</li>
+                </ul>
+                <p><a href="events.html">View the full yearly schedule</a></p>
+            </article>
+        </section>
+
+        <footer class="footer">
+            <p>EduSchool Principal Dashboard</p>
+        </footer>
+    </main>
+</body>
+</html>
