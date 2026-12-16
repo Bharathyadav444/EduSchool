@@ -3,72 +3,205 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f7fa">
+    <meta name="description" content="School-wide performance, staffing, attendance, and finance at a glance.">
     <title>Principal Dashboard | EduSchool</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="top-header">
-        <h1>🏫 EduSchool</h1>
-        <a href="login.html">Log out</a>
-    </header>
+<body class="principal-dashboard-page">
+    <aside class="principal-sidebar">
+        <a class="principal-brand" href="#dashboard" aria-label="Greenfield Academy dashboard">
+            <span class="principal-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13M2 21h20M8 21v-6h8v6M8 10h.01M12 10h.01M16 10h.01"/></svg>
+            </span>
+            <span>Greenfield<small>ACADEMY</small></span>
+        </a>
+        <p class="principal-sidebar-label">SCHOOL MANAGEMENT</p>
+        <nav class="principal-navigation" aria-label="Principal navigation">
+            <a class="principal-nav-link active" href="#dashboard" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a>
+            <a class="principal-nav-link" href="students.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6M17 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg><span>Students</span></a>
+            <a class="principal-nav-link" href="teachers.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20M16 5h5M18.5 2.5v5M17 15.2a4.7 4.7 0 0 1 4.5 4.8"/></svg><span>Teachers</span></a>
+            <a class="principal-nav-link" href="#classes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V7l9-4 9 4v13M2 20h20M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg><span>Classes</span></a>
+            <a class="principal-nav-link" href="#attendance"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg><span>Attendance</span></a>
+            <a class="principal-nav-link" href="#exams"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 4.5v17M8 7h8M8 11h7"/></svg><span>Exams</span></a>
+            <a class="principal-nav-link" href="#academic-reports"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17"/><path d="m7 15 4-4 3 2 6-7"/></svg><span>Reports</span></a>
+            <a class="principal-nav-link" href="#finance"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3M16 14v2M16 12v.01"/></svg><span>Finance</span></a>
+            <a class="principal-nav-link" href="#announcements"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14V9a2 2 0 0 1 2-2h3l8-4v17l-8-4H6a2 2 0 0 1-2-2ZM9 16l2 5h4l-3-6M20 8l2-2M20 15l2 2"/></svg><span>Notices</span></a>
+            <a class="principal-nav-link" href="#settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4L7.3 15a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1-.1 2Z"/></svg><span>Settings</span></a>
+        </nav>
+        <a class="principal-nav-link principal-logout" href="principal-login.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Logout</span></a>
+    </aside>
 
-    <nav class="navigation" aria-label="Main navigation">
-        <a href="dashboard.html#dashboard">Dashboard</a>
-        <a href="students.html">Students</a>
-        <a href="teachers.html">Teachers</a>
-        <a href="principal.html" aria-current="page">Principal</a>
-        <a href="dashboard.html#attendance">Attendance</a>
-        <a href="leaves.html">Leaves</a>
-        <a href="events.html">Events</a>
-    </nav>
+    <main class="principal-main" id="dashboard">
+        <header class="principal-topbar">
+            <div class="principal-school-identity">
+                <span class="principal-header-logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13M2 21h20M8 21v-6h8v6M8 10h.01M12 10h.01M16 10h.01"/></svg></span>
+                <span><strong>Greenfield Academy</strong><small>School administration</small></span>
+            </div>
+            <div class="principal-topbar-actions">
+                <a class="principal-notification" href="#announcements" aria-label="Notifications: 4 unread">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span aria-hidden="true"></span>
+                </a>
+                <a class="principal-profile" href="#settings" aria-label="Dr. Olivia Bennett, principal profile">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="">
+                    <span><strong>Dr. Olivia Bennett</strong><small>School Principal</small></span>
+                    <svg class="principal-profile-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                </a>
+            </div>
+        </header>
 
-    <main class="main-content">
-        <section class="welcome">
-            <h2>Principal dashboard</h2>
-            <p>School-wide enrollment, staffing, attendance, and event overview.</p>
-        </section>
+        <div class="principal-content">
+            <section class="principal-welcome">
+                <div>
+                    <p class="principal-eyebrow">TUESDAY, DECEMBER 15, 2026 <span>•</span> TERM 2</p>
+                    <h1>Good morning, Dr. Bennett</h1>
+                    <p>Your school at a glance. Here’s what’s happening across Greenfield today.</p>
+                </div>
+                <a class="principal-primary-button" href="#academic-reports"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17"/><path d="m7 15 4-4 3 2 6-7"/></svg> View school report</a>
+            </section>
 
-        <section class="summary-cards" aria-label="School overview">
-            <article class="card">
-                <h3>Total students</h3>
-                <p class="card-number">845</p>
-            </article>
-            <article class="card">
-                <h3>Teachers</h3>
-                <p class="card-number">48</p>
-            </article>
-            <article class="card">
-                <h3>Classes</h3>
-                <p class="card-number">24</p>
-            </article>
-            <article class="card">
-                <h3>Today's attendance</h3>
-                <p class="card-number">92%</p>
-            </article>
-        </section>
+            <section class="principal-metrics" aria-label="School key metrics">
+                <article class="principal-metric-card">
+                    <span class="principal-metric-icon metric-students" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6"/></svg></span>
+                    <span class="principal-metric-label">Total students</span><strong>845</strong><small><b class="metric-up">↑ 4.8%</b> vs last term</small>
+                </article>
+                <article class="principal-metric-card">
+                    <span class="principal-metric-icon metric-teachers" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20M16 5h5M18.5 2.5v5"/></svg></span>
+                    <span class="principal-metric-label">Total teachers</span><strong>48</strong><small><b class="metric-up">↑ 2</b> this academic year</small>
+                </article>
+                <article class="principal-metric-card" id="classes">
+                    <span class="principal-metric-icon metric-classes" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20V7l9-4 9 4v13M2 20h20M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg></span>
+                    <span class="principal-metric-label">Total classes</span><strong>24</strong><small>Across grades 1–12</small>
+                </article>
+                <article class="principal-metric-card">
+                    <span class="principal-metric-icon metric-attendance" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7 10 17l-5-5"/><circle cx="12" cy="12" r="9"/></svg></span>
+                    <span class="principal-metric-label">Attendance</span><strong>92.4<span>%</span></strong><small><b class="metric-up">↑ 1.6%</b> vs last week</small>
+                </article>
+                <article class="principal-metric-card">
+                    <span class="principal-metric-icon metric-exams" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 4.5v17M8 7h8M8 11h7M8 15h4"/></svg></span>
+                    <span class="principal-metric-label">Exam results</span><strong>86.8<span>%</span></strong><small>School-wide average</small>
+                </article>
+                <article class="principal-metric-card" id="finance">
+                    <span class="principal-metric-icon metric-revenue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3M16 14v2M16 12v.01"/></svg></span>
+                    <span class="principal-metric-label">School revenue</span><strong class="metric-revenue-number">₹18.4L</strong><small><b class="metric-up">↑ 8.2%</b> this quarter</small>
+                </article>
+            </section>
 
-        <section class="content-panels" aria-label="School operations">
-            <article class="panel">
-                <h2>Attendance overview</h2>
-                <p>Students present today: <strong>92%</strong></p>
-                <progress value="92" max="100">92%</progress>
-                <p class="small-text">92 out of every 100 students are at school today.</p>
-            </article>
+            <div class="principal-dashboard-grid">
+                <section class="principal-panel performance-overview" aria-labelledby="school-performance-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">ACADEMIC YEAR 2026–27</p><h2 id="school-performance-title">School performance overview</h2></div>
+                        <a class="principal-text-link" href="#academic-reports">View report <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="school-performance-layout">
+                        <div class="school-performance-chart">
+                            <div class="performance-chart-title"><span>Average assessment score</span><strong>86.8% <small>↑ 3.4%</small></strong></div>
+                            <div class="principal-chart" role="img" aria-label="Average assessment scores: August 74 percent, September 79 percent, October 76 percent, November 84 percent, December 87 percent">
+                                <span class="chart-gridline chart-line-one"></span><span class="chart-gridline chart-line-two"></span><span class="chart-gridline chart-line-three"></span>
+                                <div class="principal-chart-column"><i style="height:74%"></i><small>Aug</small></div>
+                                <div class="principal-chart-column"><i style="height:79%"></i><small>Sep</small></div>
+                                <div class="principal-chart-column"><i style="height:76%"></i><small>Oct</small></div>
+                                <div class="principal-chart-column"><i style="height:84%"></i><small>Nov</small></div>
+                                <div class="principal-chart-column chart-column-current"><i style="height:87%"></i><small>Dec</small></div>
+                            </div>
+                        </div>
+                        <div class="performance-highlights">
+                            <div><span class="highlight-dot highlight-purple"></span><span><small>Top subject</small><strong>Mathematics</strong></span><b>91%</b></div>
+                            <div><span class="highlight-dot highlight-green"></span><span><small>Most improved</small><strong>Science</strong></span><b>+6.2%</b></div>
+                            <div><span class="highlight-dot highlight-orange"></span><span><small>Students on track</small><strong>Academic progress</strong></span><b>78%</b></div>
+                            <a class="principal-outline-link" href="#academic-reports">Explore academic reports <span aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                </section>
 
-            <article class="panel">
-                <h2>Upcoming events</h2>
-                <ul>
-                    <li>June 12 — Sports day</li>
-                    <li>June 18 — Science fair</li>
-                    <li>June 25 — Parent meeting</li>
-                </ul>
-                <p><a href="events.html">View the full yearly schedule</a></p>
-            </article>
-        </section>
+                <section class="principal-panel teacher-management" aria-labelledby="teacher-management-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">YOUR SCHOOL TEAM</p><h2 id="teacher-management-title">Teacher management</h2></div>
+                        <a class="principal-text-link" href="teachers.html">View all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="principal-table-wrap">
+                        <table class="principal-table">
+                            <thead><tr><th scope="col">Teacher</th><th scope="col">Department</th><th scope="col">Status</th></tr></thead>
+                            <tbody>
+                                <tr><td><span class="table-person"><span class="table-avatar avatar-lilac">MC</span><span><strong>Maya Chen</strong><small>EMP-1024</small></span></span></td><td>Science</td><td><span class="principal-status status-active">Active</span></td></tr>
+                                <tr><td><span class="table-person"><span class="table-avatar avatar-peach">JR</span><span><strong>James Rivera</strong><small>EMP-1088</small></span></span></td><td>Mathematics</td><td><span class="principal-status status-active">Active</span></td></tr>
+                                <tr><td><span class="table-person"><span class="table-avatar avatar-blue">AP</span><span><strong>Anika Patel</strong><small>EMP-1103</small></span></span></td><td>Languages</td><td><span class="principal-status status-leave">On leave</span></td></tr>
+                                <tr><td><span class="table-person"><span class="table-avatar avatar-green">DW</span><span><strong>Daniel Wilson</strong><small>EMP-1127</small></span></span></td><td>Humanities</td><td><span class="principal-status status-active">Active</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
 
-        <footer class="footer">
-            <p>EduSchool Principal Dashboard</p>
-        </footer>
+                <section class="principal-panel student-statistics" aria-labelledby="student-statistics-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">ENROLLMENT OVERVIEW</p><h2 id="student-statistics-title">Student statistics</h2></div>
+                        <a class="principal-text-link" href="students.html">All students <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="student-total-row"><strong>845</strong><span>enrolled students</span><b>↑ 4.8%</b></div>
+                    <div class="student-stat-bars" role="img" aria-label="Students by grade: Grades 1 to 4, 246 students; Grades 5 to 8, 318 students; Grades 9 to 12, 281 students">
+                        <div><span>Grades 1–4</span><div><i style="width:77%"></i></div><strong>246</strong></div>
+                        <div><span>Grades 5–8</span><div><i style="width:100%"></i></div><strong>318</strong></div>
+                        <div><span>Grades 9–12</span><div><i style="width:88%"></i></div><strong>281</strong></div>
+                    </div>
+                    <div class="student-stat-footer"><span><i class="student-legend-boys"></i> Boys <strong>438</strong></span><span><i class="student-legend-girls"></i> Girls <strong>407</strong></span></div>
+                </section>
+
+                <section class="principal-panel attendance-reports" id="attendance" aria-labelledby="attendance-report-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">TUESDAY, DECEMBER 15</p><h2 id="attendance-report-title">Attendance reports</h2></div>
+                        <a class="principal-text-link" href="#academic-reports">Full report <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="attendance-report-total"><span><strong>92.4%</strong><small>school attendance today</small></span><span class="attendance-ring" role="img" aria-label="92.4 percent attendance"><span>92<small>%</small></span></span></div>
+                    <div class="attendance-report-stats"><span><i class="att-present"></i>Present <strong>781</strong></span><span><i class="att-absent"></i>Absent <strong>42</strong></span><span><i class="att-late"></i>Late <strong>22</strong></span></div>
+                    <div class="attendance-week-note"><span aria-hidden="true">↗</span> <strong>1.6%</strong> higher than last week</div>
+                </section>
+
+                <section class="principal-panel events-panel" id="exams" aria-labelledby="upcoming-events-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">SAVE THE DATE</p><h2 id="upcoming-events-title">Upcoming events</h2></div>
+                        <a class="principal-text-link" href="events.html">Calendar <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="principal-event-list">
+                        <li><span class="principal-event-date"><strong>18</strong><small>DEC</small></span><span><strong>Winter music showcase</strong><small>Auditorium <b>·</b> 4:00 PM</small></span><span class="event-label event-purple">School</span></li>
+                        <li><span class="principal-event-date"><strong>22</strong><small>DEC</small></span><span><strong>Parent–teacher meetings</strong><small>All grades <b>·</b> 9:00 AM</small></span><span class="event-label event-blue">Families</span></li>
+                        <li><span class="principal-event-date"><strong>07</strong><small>JAN</small></span><span><strong>Term 2 examinations</strong><small>Grades 6–12 <b>·</b> All day</small></span><span class="event-label event-orange">Academic</span></li>
+                    </ul>
+                </section>
+
+                <section class="principal-panel announcements-panel" id="announcements" aria-labelledby="announcements-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">SCHOOL-WIDE UPDATES</p><h2 id="announcements-title">Recent announcements</h2></div>
+                        <span class="announcement-unread">4 unread</span>
+                    </div>
+                    <ul class="principal-announcement-list">
+                        <li><span class="announcement-icon announcement-purple" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14V9a2 2 0 0 1 2-2h3l8-4v17l-8-4H6a2 2 0 0 1-2-2Z"/></svg></span><span><strong>Winter break schedule published</strong><small>Administration <b>·</b> 2 hours ago</small></span><i aria-label="Unread"></i></li>
+                        <li><span class="announcement-icon announcement-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/><circle cx="12" cy="12" r="9"/></svg></span><span><strong>Science fair registrations are open</strong><small>Academic office <b>·</b> Yesterday</small></span><i aria-label="Unread"></i></li>
+                        <li><span class="announcement-icon announcement-orange" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5M12 17v.01"/></svg></span><span><strong>Fire drill scheduled for Friday</strong><small>Facilities <b>·</b> Dec 13</small></span></li>
+                    </ul>
+                    <a class="principal-outline-link" href="#announcements-title">Open notice board <span aria-hidden="true">→</span></a>
+                </section>
+
+                <section class="principal-panel academic-reports" id="academic-reports" aria-labelledby="academic-reports-title">
+                    <div class="principal-panel-heading">
+                        <div><p class="principal-eyebrow">INSIGHTS &amp; ANALYTICS</p><h2 id="academic-reports-title">Academic reports</h2></div>
+                        <span class="reports-period">Term 2 · 2026–27</span>
+                    </div>
+                    <div class="academic-report-grid">
+                        <a class="academic-report-card" href="#school-performance-title"><span class="report-icon report-violet"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h17"/><path d="m7 15 4-4 3 2 6-7"/></svg></span><span><strong>Academic performance</strong><small>Grades, subjects &amp; trends</small></span><span class="report-arrow" aria-hidden="true">↗</span></a>
+                        <a class="academic-report-card" href="#attendance"><span class="report-icon report-green"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg></span><span><strong>Attendance summary</strong><small>Daily and term comparisons</small></span><span class="report-arrow" aria-hidden="true">↗</span></a>
+                        <a class="academic-report-card" href="#teacher-management-title"><span class="report-icon report-blue"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20v-1.2A4.8 4.8 0 0 1 7.3 14h3.4a4.8 4.8 0 0 1 4.8 4.8V20"/></svg></span><span><strong>Staff &amp; classes</strong><small>Staffing and class coverage</small></span><span class="report-arrow" aria-hidden="true">↗</span></a>
+                        <a class="academic-report-card" href="#finance"><span class="report-icon report-orange"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span><span><strong>Finance overview</strong><small>Revenue and fee collection</small></span><span class="report-arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </section>
+
+                <section class="principal-panel settings-panel" id="settings" aria-labelledby="settings-title">
+                    <div class="settings-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4L7.3 15a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1-.1 2Z"/></svg></div>
+                    <div><p class="principal-eyebrow">PREFERENCES</p><h2 id="settings-title">Dashboard settings</h2><p>Manage your school profile and notification preferences.</p></div>
+                    <a class="principal-text-link" href="#settings">Account settings <span aria-hidden="true">↗</span></a>
+                </section>
+            </div>
+            <footer class="principal-footer"><span>© 2026 Greenfield Academy</span><span>Growing brighter, together.</span><a href="#dashboard">Back to top ↑</a></footer>
+        </div>
     </main>
 </body>
 </html>

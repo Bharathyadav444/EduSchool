@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f6fc">
+    <meta name="description" content="Sign in to your EduSchool student dashboard.">
+    <title>Student Login | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="student-portal-login-page">
+    <main class="student-portal-login-card">
+        <a class="student-portal-login-brand" href="student-login.html" aria-label="EduSchool student sign in">
+            <span class="student-portal-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg>
+            </span>
+            <span>edu<span>school</span></span>
+        </a>
+        <span class="student-portal-login-badge">STUDENT PORTAL</span>
+        <h1>Welcome back</h1>
+        <p class="student-portal-login-intro">Sign in to check your classes, keep track of your progress, and see what’s next.</p>
+        <form action="student-dashboard.html">
+            <label for="student-email">School email</label>
+            <input id="student-email" name="email" type="email" autocomplete="username" placeholder="you@school.edu" required>
+            <div class="student-portal-password-label"><label for="student-password">Password</label><a href="#help">Need help?</a></div>
+            <input id="student-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button type="submit">Sign in to dashboard <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="student-portal-login-help" id="help">Having trouble signing in? Ask your teacher or school administrator for help.</p>
+        <p class="student-portal-login-switch">School staff? <a href="login.html">Go to staff login</a></p>
+    </main>
+</body>
+</html>

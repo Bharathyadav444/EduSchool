@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f7fa">
+    <meta name="description" content="Sign in to your Greenfield Academy principal dashboard.">
+    <title>Principal Login | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="principal-login-page">
+    <main class="principal-login-card">
+        <a class="principal-login-brand" href="principal-login.html" aria-label="Greenfield Academy principal sign in">
+            <span class="principal-login-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13M2 21h20M8 21v-6h8v6M8 10h.01M12 10h.01M16 10h.01"/></svg></span>
+            <span>Greenfield<small>ACADEMY</small></span>
+        </a>
+        <span class="principal-login-badge">LEADERSHIP PORTAL</span>
+        <h1>Welcome back</h1>
+        <p class="principal-login-intro">Sign in to review school performance and keep your community moving forward.</p>
+        <form action="principal.html">
+            <label for="principal-email">Work email</label>
+            <input id="principal-email" name="email" type="email" autocomplete="username" placeholder="you@greenfield.edu" required>
+            <div class="principal-password-label"><label for="principal-password">Password</label><a href="#help">Need help?</a></div>
+            <input id="principal-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+            <button type="submit">Sign in to dashboard <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="principal-login-help" id="help">Having trouble signing in? Contact your school administrator.</p>
+        <p class="principal-login-switch">School administrator? <a href="login.html">Go to admin login</a></p>
+    </main>
+</body>
+</html>

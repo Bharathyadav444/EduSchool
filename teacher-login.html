@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fc">
+    <meta name="description" content="Sign in to your EduSchool teacher dashboard.">
+    <title>Teacher Login | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="teacher-login-page">
+    <main class="teacher-login-card">
+        <a class="teacher-login-brand" href="teacher-login.html" aria-label="EduSchool teacher sign in">
+            <span class="teacher-login-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg>
+            </span>
+            <span>edu<span>school</span></span>
+        </a>
+        <span class="teacher-login-badge">TEACHER PORTAL</span>
+        <h1>Welcome back</h1>
+        <p class="teacher-login-intro">Sign in to manage your classes and pick up where you left off.</p>
+
+        <form action="teacher-dashboard.html">
+            <label for="teacher-email">Email address</label>
+            <input id="teacher-email" name="email" type="email" autocomplete="username" placeholder="you@school.edu" required>
+
+            <div class="teacher-password-label">
+                <label for="teacher-password">Password</label>
+                <a href="#help">Need help?</a>
+            </div>
+            <input id="teacher-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+
+            <button type="submit">Sign in to dashboard <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="teacher-login-help" id="help">Having trouble signing in? Contact your school administrator.</p>
+        <p class="teacher-login-switch">School administrator? <a href="login.html">Go to admin login</a></p>
+    </main>
+</body>
+</html>

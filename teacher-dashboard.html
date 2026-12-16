@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fc">
+    <meta name="description" content="Your classes, assignments, attendance, and exams at a glance.">
+    <title>Teacher Dashboard | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="teacher-dashboard-page">
+    <aside class="teacher-sidebar">
+        <a class="teacher-brand" href="#dashboard" aria-label="EduSchool teacher dashboard">
+            <span class="teacher-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg>
+            </span>
+            <span>edu<span>school</span></span>
+        </a>
+        <p class="teacher-sidebar-label">TEACHING</p>
+        <nav class="teacher-navigation" aria-label="Teacher navigation">
+            <a class="teacher-nav-link active" href="#dashboard" aria-current="page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span>
+            </a>
+            <a class="teacher-nav-link" href="#students">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6M17 15h.5a3.5 3.5 0 0 1 3.5 3.5V20"/></svg><span>Students</span>
+            </a>
+            <a class="teacher-nav-link" href="#attendance">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg><span>Attendance</span>
+            </a>
+            <a class="teacher-nav-link" href="#assignments">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg><span>Assignments</span>
+            </a>
+            <a class="teacher-nav-link" href="#exams">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 4.5v17M8 7h8M8 11h7"/></svg><span>Exams</span>
+            </a>
+            <a class="teacher-nav-link" href="#reports">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17"/><path d="m7 15 4-4 3 2 6-7"/></svg><span>Reports</span>
+            </a>
+            <a class="teacher-nav-link" href="#messages">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-6a7.5 7.5 0 1 1 17-3.5Z"/><path d="M8 11h8M8 14h5"/></svg><span>Messages</span>
+            </a>
+            <a class="teacher-nav-link" href="#profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profile</span>
+            </a>
+        </nav>
+        <a class="teacher-nav-link teacher-logout" href="teacher-login.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Logout</span>
+        </a>
+    </aside>
+
+    <main class="teacher-main" id="dashboard">
+        <header class="teacher-topbar">
+            <div class="teacher-heading">
+                <p class="teacher-breadcrumb">Workspace <span>/</span> Teacher dashboard</p>
+                <h1>Teacher dashboard</h1>
+            </div>
+            <div class="teacher-topbar-actions">
+                <a class="teacher-notification" href="#messages" aria-label="Notifications: 3 unread">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+                    <span aria-hidden="true"></span>
+                </a>
+                <a class="teacher-profile" id="profile" href="#profile" aria-label="Maya Chen, view profile">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="">
+                    <span><strong>Maya Chen</strong><small>Science teacher</small></span>
+                    <svg class="teacher-profile-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                </a>
+            </div>
+        </header>
+
+        <div class="teacher-content">
+            <section class="teacher-welcome">
+                <div>
+                    <p class="teacher-eyebrow">TUESDAY, DECEMBER 15, 2026</p>
+                    <h2>Good morning, Maya <span aria-hidden="true">✦</span></h2>
+                    <p>Here’s your teaching day at a glance. You’ve got this!</p>
+                </div>
+                <a class="teacher-primary-button" href="#assignments"><span aria-hidden="true">＋</span> Create assignment</a>
+            </section>
+
+            <section class="teacher-stats" aria-label="Teaching overview">
+                <article class="teacher-stat-card">
+                    <span class="teacher-stat-icon stat-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 18.5V20"/><circle cx="10" cy="7.5" r="3.5"/><path d="M16 4.2a3.5 3.5 0 0 1 0 6.6"/></svg></span>
+                    <span class="teacher-stat-label">Total students</span><strong>128</strong><small><span class="teacher-positive">↑ 6</span> from last term</small>
+                </article>
+                <article class="teacher-stat-card">
+                    <span class="teacher-stat-icon stat-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20V7l9-4 9 4v13M2 20h20M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg></span>
+                    <span class="teacher-stat-label">My classes</span><strong>6</strong><small>Across grades 8–10</small>
+                </article>
+                <article class="teacher-stat-card">
+                    <span class="teacher-stat-icon stat-amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg></span>
+                    <span class="teacher-stat-label">Assignments pending</span><strong>12</strong><small><span class="teacher-attention">4 due today</span></small>
+                </article>
+                <article class="teacher-stat-card">
+                    <span class="teacher-stat-icon stat-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7 10 17l-5-5"/><circle cx="12" cy="12" r="9"/></svg></span>
+                    <span class="teacher-stat-label">Attendance rate</span><strong>96<span class="teacher-stat-percent">%</span></strong><small><span class="teacher-positive">↑ 2.4%</span> this month</small>
+                </article>
+            </section>
+
+            <div class="teacher-dashboard-grid">
+                <section class="teacher-panel schedule-panel" aria-labelledby="schedule-title">
+                    <div class="teacher-panel-heading">
+                        <div><p class="teacher-eyebrow">TUESDAY · DEC 15</p><h2 id="schedule-title">Today’s schedule</h2></div>
+                        <a class="teacher-text-link" href="#schedule-title">Full timetable <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ol class="teacher-schedule">
+                        <li class="schedule-item schedule-current">
+                            <time><strong>08:30</strong><span>09:15 AM</span></time>
+                            <i aria-hidden="true"></i>
+                            <div><strong>Biology · Grade 10A</strong><span>Cell structure &amp; function</span><small>Room 204 <b>•</b> 28 students</small></div>
+                            <span class="schedule-status">In progress</span>
+                        </li>
+                        <li class="schedule-item">
+                            <time><strong>09:30</strong><span>10:15 AM</span></time>
+                            <i aria-hidden="true"></i>
+                            <div><strong>General Science · Grade 8B</strong><span>Energy in everyday life</span><small>Room 108 <b>•</b> 24 students</small></div>
+                        </li>
+                        <li class="schedule-item">
+                            <time><strong>11:00</strong><span>11:45 AM</span></time>
+                            <i aria-hidden="true"></i>
+                            <div><strong>Biology · Grade 9C</strong><span>Plant systems &amp; adaptation</span><small>Lab 2 <b>•</b> 26 students</small></div>
+                        </li>
+                        <li class="schedule-item">
+                            <time><strong>01:15</strong><span>02:00 PM</span></time>
+                            <i aria-hidden="true"></i>
+                            <div><strong>Planning period</strong><span>Weekly curriculum review</span><small>Faculty room</small></div>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="teacher-panel assignment-panel" id="assignments" aria-labelledby="assignments-title">
+                    <div class="teacher-panel-heading">
+                        <div><p class="teacher-eyebrow">NEEDS YOUR ATTENTION</p><h2 id="assignments-title">Recent assignments</h2></div>
+                        <a class="teacher-text-link" href="#assignments-title">View all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="teacher-assignment-list">
+                        <li><span class="assignment-mark mark-purple" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg></span><span class="assignment-copy"><strong>Cell Biology Worksheet</strong><small>Grade 10A <b>·</b> Due today</small></span><span class="assignment-count">8 left</span></li>
+                        <li><span class="assignment-mark mark-orange" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg></span><span class="assignment-copy"><strong>Energy Lab Report</strong><small>Grade 8B <b>·</b> Due tomorrow</small></span><span class="assignment-count">4 left</span></li>
+                        <li><span class="assignment-mark mark-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg></span><span class="assignment-copy"><strong>Plant Systems Review</strong><small>Grade 9C <b>·</b> Due Dec 18</small></span><span class="assignment-count">0 left</span></li>
+                    </ul>
+                    <a class="teacher-outline-button" href="#assignments-title">Review submissions <span aria-hidden="true">→</span></a>
+                </section>
+
+                <section class="teacher-panel performance-panel" id="students" aria-labelledby="performance-title">
+                    <div class="teacher-panel-heading">
+                        <div><p class="teacher-eyebrow">CLASS SNAPSHOT</p><h2 id="performance-title">Student performance</h2></div>
+                        <a class="teacher-text-link" href="#reports">View reports <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="performance-summary">
+                        <div><strong>84.6<span>%</span></strong><small>Class average</small></div>
+                        <span class="performance-trend">↗ 3.2% <small>this term</small></span>
+                    </div>
+                    <div class="performance-bars" role="img" aria-label="Class performance: Grade 8B 78 percent, Grade 9C 85 percent, Grade 10A 91 percent">
+                        <div><span>Grade 8B</span><div class="performance-track"><i style="width: 78%"></i></div><strong>78%</strong></div>
+                        <div><span>Grade 9C</span><div class="performance-track"><i style="width: 85%"></i></div><strong>85%</strong></div>
+                        <div><span>Grade 10A</span><div class="performance-track"><i style="width: 91%"></i></div><strong>91%</strong></div>
+                    </div>
+                    <div class="performance-note"><span aria-hidden="true">✦</span> Grade 10A is your top-performing class this term.</div>
+                </section>
+
+                <section class="teacher-panel attendance-panel" id="attendance" aria-labelledby="attendance-title">
+                    <div class="teacher-panel-heading">
+                        <div><p class="teacher-eyebrow">TUESDAY, DECEMBER 15</p><h2 id="attendance-title">Attendance summary</h2></div>
+                        <a class="teacher-text-link" href="#reports">View report <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="attendance-total"><strong>123<span>/128</span></strong><span class="attendance-pct">96%</span></div>
+                    <div class="attendance-progress"><span></span></div>
+                    <div class="attendance-legend"><span><i class="legend-present"></i>Present <strong>123</strong></span><span><i class="legend-absent"></i>Absent <strong>5</strong></span></div>
+                    <div class="attendance-footnote"><span class="attendance-check" aria-hidden="true">✓</span> Attendance is up <strong>2.4%</strong> from last week</div>
+                </section>
+
+                <section class="teacher-panel exams-panel" id="exams" aria-labelledby="exams-title">
+                    <div class="teacher-panel-heading">
+                        <div><p class="teacher-eyebrow">MARK YOUR CALENDAR</p><h2 id="exams-title">Upcoming exams</h2></div>
+                        <a class="teacher-text-link" href="#exams-title">View all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="teacher-exam-list">
+                        <li><span class="exam-date"><strong>18</strong><small>DEC</small></span><span class="exam-copy"><strong>Biology · Unit 4</strong><small>Grade 10A <b>·</b> 9:00 AM</small></span><span class="exam-tag exam-soon">In 3 days</span></li>
+                        <li><span class="exam-date"><strong>07</strong><small>JAN</small></span><span class="exam-copy"><strong>Science · Mid-term</strong><small>Grade 8B <b>·</b> 10:30 AM</small></span><span class="exam-tag">In 23 days</span></li>
+                        <li><span class="exam-date"><strong>12</strong><small>JAN</small></span><span class="exam-copy"><strong>Biology · Practical</strong><small>Grade 9C <b>·</b> 1:00 PM</small></span><span class="exam-tag">In 28 days</span></li>
+                    </ul>
+                </section>
+
+                <section class="teacher-panel messages-panel" id="messages" aria-labelledby="messages-title">
+                    <div class="teacher-panel-heading">
+                        <div><p class="teacher-eyebrow">STAY CONNECTED</p><h2 id="messages-title">Messages</h2></div>
+                        <span class="message-unread">2 new</span>
+                    </div>
+                    <div class="teacher-message">
+                        <span class="message-avatar">JL</span>
+                        <span><strong>Jordan Lee <i aria-label="Unread"></i></strong><small>Quick question about tomorrow’s lab...</small></span>
+                        <time datetime="2026-12-15T09:12">9:12</time>
+                    </div>
+                    <div class="teacher-message">
+                        <span class="message-avatar message-avatar-coral">SP</span>
+                        <span><strong>Sarah Patel</strong><small>Thanks for sharing the study guide!</small></span>
+                        <time datetime="2026-12-14T16:40">Yesterday</time>
+                    </div>
+                    <a class="teacher-outline-button" href="#messages-title">Open inbox <span aria-hidden="true">→</span></a>
+                </section>
+            </div>
+
+            <footer class="teacher-footer"><span>© 2026 EduSchool</span><span>Making every lesson count.</span><a id="reports" href="#performance-title">Teaching reports <span aria-hidden="true">↗</span></a></footer>
+        </div>
+    </main>
+</body>
+</html>

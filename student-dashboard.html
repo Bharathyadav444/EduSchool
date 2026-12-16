@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f6fc">
+    <meta name="description" content="Aanya's classes, attendance, grades, assignments, and timetable.">
+    <title>Student Dashboard | EduSchool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="student-portal-page">
+    <aside class="student-portal-sidebar">
+        <a class="student-portal-brand" href="#dashboard" aria-label="EduSchool student dashboard">
+            <span class="student-portal-brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 9 9-5 9 5-9 5-9-5Z"/><path d="M7 11.2V16c2.8 2.4 7.2 2.4 10 0v-4.8M21 9v6"/></svg></span>
+            <span>edu<span>school</span></span>
+        </a>
+        <p class="student-portal-sidebar-label">MY LEARNING</p>
+        <nav class="student-portal-navigation" aria-label="Student navigation">
+            <a class="student-portal-nav-link active" href="#dashboard" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a>
+            <a class="student-portal-nav-link" href="#courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c3 2.5 7 2.5 10 0v-5M21 8v6"/></svg><span>My courses</span></a>
+            <a class="student-portal-nav-link" href="#attendance"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15l2.5 2.5L16 13"/></svg><span>Attendance</span></a>
+            <a class="student-portal-nav-link" href="#grades"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17"/><path d="m7 15 4-4 3 2 6-7"/></svg><span>Grades</span></a>
+            <a class="student-portal-nav-link" href="#assignments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg><span>Assignments</span><span class="student-portal-nav-count">3</span></a>
+            <a class="student-portal-nav-link" href="#timetable"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18M8 13h3M8 17h6"/></svg><span>Timetable</span></a>
+            <a class="student-portal-nav-link" href="#notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><span>Notifications</span><span class="student-portal-nav-count">2</span></a>
+            <a class="student-portal-nav-link" href="#settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4L7.3 15a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1-.1 2Z"/></svg><span>Settings</span></a>
+        </nav>
+        <a class="student-portal-nav-link student-portal-logout" href="student-login.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg><span>Logout</span></a>
+    </aside>
+
+    <main class="student-portal-main" id="dashboard">
+        <header class="student-portal-topbar">
+            <div class="student-portal-topbar-title"><p>Greenfield Academy <span>/</span> Student portal</p><h1>My dashboard</h1></div>
+            <div class="student-portal-topbar-actions">
+                <a class="student-portal-notification-button" href="#notifications" aria-label="2 unread notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i aria-hidden="true"></i></a>
+                <a class="student-portal-top-profile" href="#profile" aria-label="Aanya Sharma, view profile">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=96&amp;h=96&amp;q=80" alt="">
+                    <span><strong>Aanya Sharma</strong><small>Grade 10 · Class A</small></span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+                </a>
+            </div>
+        </header>
+
+        <div class="student-portal-content">
+            <section class="student-portal-welcome" id="profile" aria-labelledby="student-welcome-title">
+                <div class="student-portal-welcome-copy">
+                    <p class="student-portal-eyebrow">TUESDAY, DECEMBER 15, 2026 <span>•</span> TERM 2</p>
+                    <h2 id="student-welcome-title">Good afternoon, Aanya <span aria-hidden="true">✦</span></h2>
+                    <p>You’re making great progress. Here’s what’s happening with your learning today.</p>
+                    <div class="student-portal-identity"><span>STUDENT ID</span><strong>GS-10A-0845</strong><i></i><span>HOMEROOM</span><strong>Ms. Chen</strong></div>
+                </div>
+                <div class="student-portal-welcome-profile">
+                    <span class="student-portal-profile-ring"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=144&amp;h=144&amp;q=80" alt="Aanya Sharma"></span>
+                    <span class="student-portal-profile-caption"><strong>Aanya Sharma</strong><small>Grade 10 · Class A</small></span>
+                    <span class="student-portal-term-chip">2026–27</span>
+                </div>
+            </section>
+
+            <section class="student-portal-snapshot" aria-label="Learning snapshot">
+                <article class="student-portal-stat-card">
+                    <span class="student-portal-stat-icon portal-stat-grade" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/></svg></span>
+                    <span>Average grade</span><strong>86.4<small>%</small></strong><em>↑ 3.2% this term</em>
+                </article>
+                <article class="student-portal-stat-card">
+                    <span class="student-portal-stat-icon portal-stat-attendance" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7 10 17l-5-5"/><circle cx="12" cy="12" r="9"/></svg></span>
+                    <span>Attendance</span><strong>96.2<small>%</small></strong><em>On track this month</em>
+                </article>
+                <article class="student-portal-stat-card">
+                    <span class="student-portal-stat-icon portal-stat-assignment" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8M9 3h6v3H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m8 13 2 2 5-5"/></svg></span>
+                    <span>Due this week</span><strong>3</strong><em>Next one due tomorrow</em>
+                </article>
+                <article class="student-portal-stat-card">
+                    <span class="student-portal-stat-icon portal-stat-course" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c3 2.5 7 2.5 10 0v-5M21 8v6"/></svg></span>
+                    <span>Active courses</span><strong>6</strong><em>Across 5 subjects</em>
+                </article>
+            </section>
+
+            <div class="student-portal-grid">
+                <section class="student-portal-card student-portal-attendance" id="attendance" aria-labelledby="student-attendance-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">ATTENDANCE TRACKER</p><h2 id="student-attendance-title">You’re showing up!</h2></div>
+                        <a class="student-portal-link" href="#attendance">This month <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></a>
+                    </div>
+                    <div class="student-portal-attendance-content">
+                        <div class="student-portal-attendance-ring" role="img" aria-label="96.2 percent attendance"><span><strong>96.2<small>%</small></strong><em>Attendance</em></span></div>
+                        <div class="student-portal-attendance-details">
+                            <strong>On a great streak <span aria-hidden="true">✦</span></strong>
+                            <p>You’ve attended <b>96.2%</b> of school days this term. Keep it up!</p>
+                            <div class="student-portal-attendance-key"><span><i></i>Present <b>96.2%</b></span><span><i></i>Absent <b>3.8%</b></span></div>
+                        </div>
+                    </div>
+                    <div class="student-portal-attendance-week" aria-label="Attendance during the previous school week">
+                        <div><span>Mon</span><i class="day-present">✓</i></div><div><span>Tue</span><i class="day-present">✓</i></div><div><span>Wed</span><i class="day-present">✓</i></div><div><span>Thu</span><i class="day-present">✓</i></div><div><span>Fri</span><i class="day-away">–</i></div>
+                    </div>
+                </section>
+
+                <section class="student-portal-card student-portal-grades" id="grades" aria-labelledby="student-grades-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">TERM 2 PROGRESS</p><h2 id="student-grades-title">My grades</h2></div>
+                        <a class="student-portal-link" href="#grades">View all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="student-portal-grade-summary"><span><strong>86.4<small>%</small></strong><em>Overall average</em></span><span class="student-portal-grade-badge">A−</span></div>
+                    <div class="student-portal-grade-list">
+                        <div><span class="grade-subject-dot dot-math"></span><span>Mathematics</span><strong>92%</strong><i><b style="width:92%"></b></i></div>
+                        <div><span class="grade-subject-dot dot-science"></span><span>Biology</span><strong>89%</strong><i><b style="width:89%"></b></i></div>
+                        <div><span class="grade-subject-dot dot-english"></span><span>English</span><strong>84%</strong><i><b style="width:84%"></b></i></div>
+                        <div><span class="grade-subject-dot dot-history"></span><span>History</span><strong>81%</strong><i><b style="width:81%"></b></i></div>
+                    </div>
+                </section>
+
+                <section class="student-portal-card student-portal-course-progress" id="courses" aria-labelledby="student-courses-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">KEEP LEARNING</p><h2 id="student-courses-title">Course progress</h2></div>
+                        <a class="student-portal-link" href="#courses">All courses <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="student-portal-course-list">
+                        <article><span class="course-symbol course-math" aria-hidden="true">∑</span><div><strong>Mathematics</strong><small>Unit 6 · Quadratic equations</small><span class="course-track"><i style="width:78%"></i></span></div><b>78%</b></article>
+                        <article><span class="course-symbol course-bio" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20v-8M12 12C5 12 4 6 4 4c6 0 8 3 8 8ZM12 15c7 0 8-5 8-7-6 0-8 3-8 7Z"/></svg></span><div><strong>Biology</strong><small>Unit 4 · Cells &amp; systems</small><span class="course-track"><i style="width:64%"></i></span></div><b>64%</b></article>
+                        <article><span class="course-symbol course-english" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M12 5v15M7 20h10M8 9l4-4 4 4"/></svg></span><div><strong>English literature</strong><small>Unit 3 · Modern narratives</small><span class="course-track"><i style="width:92%"></i></span></div><b>92%</b></article>
+                    </div>
+                </section>
+
+                <section class="student-portal-card student-portal-assignments" id="assignments" aria-labelledby="student-assignments-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">A LITTLE AT A TIME</p><h2 id="student-assignments-title">Upcoming assignments</h2></div>
+                        <a class="student-portal-link" href="#assignments">See all <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ul class="student-portal-assignment-list">
+                        <li><span class="assignment-subject assignment-math" aria-hidden="true">∑</span><span><strong>Quadratic equations practice</strong><small>Mathematics <b>·</b> Ms. Rivera</small></span><time class="assignment-due assignment-due-soon" datetime="2026-12-16">Tomorrow</time></li>
+                        <li><span class="assignment-subject assignment-bio" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20v-8M12 12C5 12 4 6 4 4c6 0 8 3 8 8ZM12 15c7 0 8-5 8-7-6 0-8 3-8 7Z"/></svg></span><span><strong>Cell structure lab report</strong><small>Biology <b>·</b> Ms. Chen</small></span><time class="assignment-due" datetime="2026-12-18">Dec 18</time></li>
+                        <li><span class="assignment-subject assignment-history" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M12 5v15M7 20h10M8 9l4-4 4 4"/></svg></span><span><strong>Voices of the past essay</strong><small>History <b>·</b> Mr. Lewis</small></span><time class="assignment-due" datetime="2026-12-21">Dec 21</time></li>
+                    </ul>
+                    <a class="student-portal-outline-link" href="#assignments">Open assignment planner <span aria-hidden="true">→</span></a>
+                </section>
+
+                <section class="student-portal-card student-portal-timetable" id="timetable" aria-labelledby="student-timetable-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">TUESDAY · DEC 15</p><h2 id="student-timetable-title">Today’s timetable</h2></div>
+                        <a class="student-portal-link" href="#timetable">Full week <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <ol class="student-portal-timeline">
+                        <li class="timeline-done"><time>08:30<small>09:20</small></time><i></i><span><strong>Mathematics</strong><small>Room 204 <b>·</b> Ms. Rivera</small></span><em>Done</em></li>
+                        <li class="timeline-done"><time>09:30<small>10:20</small></time><i></i><span><strong>Physics</strong><small>Science lab <b>·</b> Mr. Patel</small></span><em>Done</em></li>
+                        <li class="timeline-done"><time>10:20<small>10:40</small></time><i></i><span><strong>Morning break</strong><small>Courtyard</small></span><em>Done</em></li>
+                        <li class="timeline-done"><time>10:45<small>11:35</small></time><i></i><span><strong>English literature</strong><small>Room 112 <b>·</b> Ms. Brooks</small></span><em>Done</em></li>
+                        <li class="timeline-next"><time>12:30<small>01:20</small></time><i></i><span><strong>History</strong><small>Room 305 <b>·</b> Mr. Lewis</small></span><em>Next</em></li>
+                    </ol>
+                </section>
+
+                <section class="student-portal-card student-portal-notifications" id="notifications" aria-labelledby="student-notifications-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">YOUR SCHOOL UPDATES</p><h2 id="student-notifications-title">Notifications</h2></div>
+                        <span class="student-portal-unread-label">2 new</span>
+                    </div>
+                    <ul class="student-portal-notice-list">
+                        <li><span class="notice-symbol notice-purple" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14V9a2 2 0 0 1 2-2h3l8-4v17l-8-4H6a2 2 0 0 1-2-2Z"/></svg></span><span><strong>Science fair sign-ups are open</strong><small>School announcements <b>·</b> 1 hour ago</small></span><i aria-label="Unread"></i></li>
+                        <li><span class="notice-symbol notice-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg></span><span><strong>Biology feedback is ready</strong><small>Ms. Chen <b>·</b> 3 hours ago</small></span><i aria-label="Unread"></i></li>
+                        <li><span class="notice-symbol notice-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3h8v4H8zM6 5H4v16h16V5h-2M8 13l2.5 2.5L16 10"/></svg></span><span><strong>Your attendance was marked present</strong><small>Today <b>·</b> 8:32 AM</small></span></li>
+                    </ul>
+                    <a class="student-portal-outline-link" href="#notifications">View all notifications <span aria-hidden="true">→</span></a>
+                </section>
+
+                <section class="student-portal-card student-portal-settings" id="settings" aria-labelledby="student-settings-title">
+                    <div class="student-portal-card-heading">
+                        <div><p class="student-portal-eyebrow">MAKE IT YOURS</p><h2 id="student-settings-title">Settings</h2></div>
+                        <span class="student-portal-settings-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4L7.3 15a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1-.1 2Z"/></svg></span>
+                    </div>
+                    <div class="student-portal-setting-row"><span><strong>Assignment reminders</strong><small>Get a nudge before a due date</small></span><label class="student-portal-switch"><input type="checkbox" checked aria-label="Assignment reminders"><i></i></label></div>
+                    <div class="student-portal-setting-row"><span><strong>Grade updates</strong><small>Know when a new grade is posted</small></span><label class="student-portal-switch"><input type="checkbox" checked aria-label="Grade updates"><i></i></label></div>
+                    <div class="student-portal-setting-row"><span><strong>Weekly progress email</strong><small>A summary every Friday</small></span><label class="student-portal-switch"><input type="checkbox" aria-label="Weekly progress email"><i></i></label></div>
+                    <p class="student-portal-settings-note">Settings are saved in this demo for this visit only.</p>
+                </section>
+            </div>
+            <footer class="student-portal-footer"><span>© 2026 EduSchool</span><span>Keep learning, one day at a time.</span><a href="#dashboard">Back to top ↑</a></footer>
+        </div>
+    </main>
+</body>
+</html>
